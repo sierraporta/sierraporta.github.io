@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-23",
+  "generated_at": "2026-11-30",
   "author": {
     "name": "David Sierra-Porta",
     "scopus_id": "57191333650",
@@ -7,7 +7,7 @@
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57191333650",
     "orcid_url": "https://orcid.org/0000-0003-3461-1347",
     "h_index": 12,
-    "citation_count": 981,
+    "citation_count": 968,
     "document_count": 73,
     "affiliation": "Universidad Tecnológica de Bolívar"
   },
@@ -39,14 +39,14 @@
     "2015": 4,
     "2016": 3,
     "2017": 6,
-    "2018": 33,
+    "2018": 30,
     "2019": 17,
-    "2020": 73,
+    "2020": 70,
     "2021": 33,
     "2022": 42,
-    "2023": 624,
-    "2024": 141,
-    "2025": 17,
+    "2023": 609,
+    "2024": 144,
+    "2025": 18,
     "2026": 5
   },
   "fingerprint": [
@@ -59,11 +59,11 @@
       "score": 91
     },
     {
-      "term": "space weather",
+      "term": "solar activity",
       "score": 91
     },
     {
-      "term": "solar activity",
+      "term": "space weather",
       "score": 91
     },
     {
@@ -115,11 +115,11 @@
       "score": 55
     },
     {
-      "term": "water cherenkov detector",
+      "term": "muography",
       "score": 55
     },
     {
-      "term": "muography",
+      "term": "water cherenkov detector",
       "score": 55
     },
     {
@@ -131,11 +131,11 @@
       "score": 45
     },
     {
-      "term": "colombia",
+      "term": "network",
       "score": 45
     },
     {
-      "term": "network",
+      "term": "colombia",
       "score": 45
     },
     {
@@ -143,7 +143,7 @@
       "score": 45
     },
     {
-      "term": "space weather forecasting",
+      "term": "solar wind",
       "score": 45
     }
   ],
@@ -287,7 +287,7 @@
     {
       "title": "RACiMo: Red Ambiental Ciudadana de Monitoreo: A Student-Centred Citizen Science Network for Environmental Monitoring, Data Literacy, and Climate Awareness in Colombia",
       "year": 2026,
-      "journal": "arXiv (Cornell University)",
+      "journal": "arXiv",
       "doi": "10.48550/arxiv.2607.14805",
       "cited_by": 0,
       "keywords": [
@@ -333,7 +333,7 @@
     {
       "title": "What visibility-graph curvature measures in Forbush decreases: a calibration on the two largest events of solar cycle 25",
       "year": 2026,
-      "journal": "arXiv (Cornell University)",
+      "journal": "arXiv",
       "doi": "10.48550/arxiv.2607.13236",
       "cited_by": 0,
       "keywords": [
@@ -484,7 +484,7 @@
         "blazars",
         "photometric time series"
       ],
-      "abstract": "We investigate graph-based representations of astronomical light curves for transient classification on a quality-controlled, class-balanced subset of the MANTRA benchmark (minimum coverage N min = 100 epochs; N = 1 , 705 objects after filtering and Non–Tr. subsampling). Each series is mapped to three visibility-graph views—horizontal (HVG), directed (DHVG), and weighted (W-HVG)—from which we extr",
+      "abstract": "We investigate graph-based representations of astronomical light curves for transient classification on a quality-controlled, class-balanced subset of the MANTRA benchmark (minimum coverage N min = 100 epochs; N = 1, 705 objects after filtering and Non–Tr. subsampling). Each series is mapped to three visibility-graph views—horizontal (HVG), directed (DHVG), and weighted (W-HVG)—from which we extra",
       "type": "Journal Article"
     },
     {
@@ -674,7 +674,7 @@
       "year": 2025,
       "journal": "PLoS ONE",
       "doi": "10.1371/journal.pone.0327716",
-      "cited_by": 8,
+      "cited_by": 9,
       "keywords": [
         "geomagnetic storms",
         "power system failures",
@@ -798,7 +798,7 @@
       "year": 2024,
       "journal": "Advances in Space Research",
       "doi": "10.1016/j.asr.2024.08.031",
-      "cited_by": 22,
+      "cited_by": 23,
       "keywords": [
         "geomagnetic storms",
         "geomagnetic storm prediction",
@@ -821,7 +821,7 @@
       "year": 2024,
       "journal": "International Journal of Remote Sensing",
       "doi": "10.1080/01431161.2024.2373338",
-      "cited_by": 11,
+      "cited_by": 12,
       "keywords": [
         "low-cost air quality sensors",
         "sensor calibration",
@@ -922,7 +922,7 @@
       "year": 2024,
       "journal": "Discover Water",
       "doi": "10.1007/s43832-024-00068-y",
-      "cited_by": 31,
+      "cited_by": 32,
       "keywords": [
         "water quality index",
         "missing data imputation",
@@ -1041,7 +1041,7 @@
       "year": 2023,
       "journal": "The Astronomical Journal",
       "doi": "10.3847/1538-3881/accff8",
-      "cited_by": 456,
+      "cited_by": 448,
       "keywords": [
         "DESI",
         "survey design",
@@ -1099,7 +1099,7 @@
       "year": 2023,
       "journal": "The Astrophysical Journal",
       "doi": "10.3847/1538-4357/aca5fa",
-      "cited_by": 137,
+      "cited_by": 130,
       "keywords": [
         "DESI survey",
         "luminous red galaxies",
@@ -1134,7 +1134,7 @@
         "solar wind parameters",
         "neutron monitor"
       ],
-      "abstract": "We investigate the cosmic rays and ten physical parameters of heliosphere behavior considering the scaling features of their temporal evolution. Our analysis start with the cosmic rays measurements by a neutron monitor station located in Moscow, as well sunspot, Ap index, Na/Np, Alfven mach number, DST index, Kp index, Plasma beta ( $\\beta $ β ), Proton temperature, $F_{10.7}$ F 10.7 index and Fie",
+      "abstract": "We investigate the cosmic rays and ten physical parameters of heliosphere behavior considering the scaling features of their temporal evolution. Our analysis start with the cosmic rays measurements by a neutron monitor station located in Moscow, as well sunspot, Ap index, Na/Np, Alfven mach number, DST index, Kp index, Plasma beta ( $\\beta $ β), Proton temperature, $F_{10.7}$ F 10.7 index and Fiel",
       "type": "Journal Article"
     },
     {
@@ -1306,7 +1306,7 @@
       "year": 2020,
       "journal": "Annals of Geophysics",
       "doi": "10.4401/ag-8353",
-      "cited_by": 32,
+      "cited_by": 29,
       "keywords": [
         "muon tomography",
         "muography",
@@ -1414,7 +1414,7 @@
       "year": 2018,
       "journal": "Scientia et technica",
       "doi": "10.22517/23447214.17511",
-      "cited_by": 7,
+      "cited_by": 6,
       "keywords": [
         "water Cherenkov detector",
         "space weather",
@@ -1431,7 +1431,7 @@
       "year": 2018,
       "journal": "Scientia et technica",
       "doi": "10.22517/23447214.17561",
-      "cited_by": 8,
+      "cited_by": 6,
       "keywords": [
         "astroparticle physics",
         "cosmic rays",
