@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30",
+  "generated_at": "2026-12-07",
   "author": {
     "name": "David Sierra-Porta",
     "scopus_id": "57191333650",
@@ -7,8 +7,8 @@
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57191333650",
     "orcid_url": "https://orcid.org/0000-0003-3461-1347",
     "h_index": 12,
-    "citation_count": 968,
-    "document_count": 73,
+    "citation_count": 988,
+    "document_count": 75,
     "affiliation": "Universidad Tecnológica de Bolívar"
   },
   "publications_by_year": {
@@ -32,7 +32,7 @@
     "2023": 7,
     "2024": 12,
     "2025": 7,
-    "2026": 20
+    "2026": 22
   },
   "citation_trend": {
     "2006": 3,
@@ -41,29 +41,29 @@
     "2017": 6,
     "2018": 30,
     "2019": 17,
-    "2020": 70,
+    "2020": 71,
     "2021": 33,
     "2022": 42,
-    "2023": 609,
-    "2024": 144,
-    "2025": 18,
-    "2026": 5
+    "2023": 623,
+    "2024": 146,
+    "2025": 19,
+    "2026": 7
   },
   "fingerprint": [
+    {
+      "term": "solar",
+      "score": 100
+    },
     {
       "term": "cosmic",
       "score": 100
     },
     {
-      "term": "solar",
+      "term": "space weather",
       "score": 91
     },
     {
       "term": "solar activity",
-      "score": 91
-    },
-    {
-      "term": "space weather",
       "score": 91
     },
     {
@@ -79,11 +79,11 @@
       "score": 73
     },
     {
-      "term": "time",
+      "term": "ray",
       "score": 64
     },
     {
-      "term": "ray",
+      "term": "time",
       "score": 64
     },
     {
@@ -95,12 +95,16 @@
       "score": 64
     },
     {
+      "term": "learning",
+      "score": 64
+    },
+    {
       "term": "machine",
       "score": 64
     },
     {
-      "term": "learning",
-      "score": 64
+      "term": "sunspot number",
+      "score": 55
     },
     {
       "term": "interplanetary magnetic field",
@@ -123,7 +127,11 @@
       "score": 55
     },
     {
-      "term": "sunspot number",
+      "term": "multifractal detrended fluctuation analysis",
+      "score": 45
+    },
+    {
+      "term": "curvature",
       "score": 45
     },
     {
@@ -137,14 +145,6 @@
     {
       "term": "colombia",
       "score": 45
-    },
-    {
-      "term": "neutron monitor data",
-      "score": 45
-    },
-    {
-      "term": "solar wind",
-      "score": 45
     }
   ],
   "sdgs": [
@@ -152,24 +152,24 @@
       "id": 13,
       "name": "Climate Action",
       "score": 100,
-      "hits": 27
+      "hits": 28
     },
     {
       "id": 7,
       "name": "Affordable and Clean Energy",
-      "score": 41,
-      "hits": 11
+      "score": 43,
+      "hits": 12
     },
     {
       "id": 4,
       "name": "Quality Education",
-      "score": 19,
+      "score": 18,
       "hits": 5
     },
     {
       "id": 11,
       "name": "Sustainable Cities and Communities",
-      "score": 19,
+      "score": 18,
       "hits": 5
     },
     {
@@ -181,11 +181,41 @@
   ],
   "publications": [
     {
+      "title": "Scale curvature of the MFDFA fluctuation surface: A calibrated diagnostic for crossover- and nonstationarity-induced spurious multifractality",
+      "year": 2026,
+      "journal": "Physica A Statistical Mechanics and its Applications",
+      "doi": "10.1016/j.physa.2026.132312",
+      "cited_by": 0,
+      "keywords": [
+        "multifractal detrended fluctuation analysis",
+        "non-stationarity",
+        "generalized Hurst exponent",
+        "long-range correlations",
+        "short-range correlations",
+        "sunspot number",
+        "electrocardiogram",
+        "S&P 500 returns",
+        "surrogate data"
+      ],
+      "abstract": "Multifractal Detrended Fluctuation Analysis (MFDFA) reduces the fluctuation surface F q ( s ) to the generalized Hurst exponent h ( q ) . Written in log–log coordinates, G ( u , q ) = log F q ( s ) with u = log s , the scale-direction curvature G u u = ∂ h local / ∂ u vanishes under exact scaling and measures how the effective exponent drifts with scale. For the second moment of two independent ad",
+      "type": "Journal Article"
+    },
+    {
+      "title": "Solar Wind Conditions Predict Whether, Not When: Onset Timing of Geomagnetically Induced Currents During the 2024 Storms",
+      "year": 2026,
+      "journal": "Space Weather",
+      "doi": "10.1029/2026sw005431",
+      "cited_by": 0,
+      "keywords": [],
+      "abstract": "Geomagnetically induced currents (GIC) are driven by rapid geomagnetic variations, yet when a given site will become active remains difficult to anticipate from upstream data. We analyze 411 artifact‐screened GIC onsets (quiet‐to‐active transitions of measured transformer‐neutral currents) recorded across the contiguous United States during the seven reportable storms of 2024, including the May 20",
+      "type": "Journal Article"
+    },
+    {
       "title": "Functional detrended fluctuation analysis: A two-layer generalization of the fluctuation measure in MFDFA and a direct discriminator of genuine versus distributional multifractality",
       "year": 2026,
       "journal": "Chaos Solitons & Fractals",
       "doi": "10.1016/j.chaos.2026.119299",
-      "cited_by": 0,
+      "cited_by": 1,
       "keywords": [
         "multifractal detrended fluctuation analysis",
         "heavy-tailed noise",
@@ -220,7 +250,7 @@
       "year": 2026,
       "journal": "Zenodo (CERN European Organization for Nuclear Research)",
       "doi": "10.5281/zenodo.22730332",
-      "cited_by": 0,
+      "cited_by": 1,
       "keywords": [
         "geomagnetically induced currents",
         "geomagnetic storms",
@@ -674,7 +704,7 @@
       "year": 2025,
       "journal": "PLoS ONE",
       "doi": "10.1371/journal.pone.0327716",
-      "cited_by": 9,
+      "cited_by": 10,
       "keywords": [
         "geomagnetic storms",
         "power system failures",
@@ -737,7 +767,7 @@
       "year": 2024,
       "journal": "Journal of Atmospheric and Solar-Terrestrial Physics",
       "doi": "10.1016/j.jastp.2024.106407",
-      "cited_by": 6,
+      "cited_by": 7,
       "keywords": [
         "cosmic ray intensity",
         "sunspot number",
@@ -798,7 +828,7 @@
       "year": 2024,
       "journal": "Advances in Space Research",
       "doi": "10.1016/j.asr.2024.08.031",
-      "cited_by": 23,
+      "cited_by": 24,
       "keywords": [
         "geomagnetic storms",
         "geomagnetic storm prediction",
@@ -1041,7 +1071,7 @@
       "year": 2023,
       "journal": "The Astronomical Journal",
       "doi": "10.3847/1538-3881/accff8",
-      "cited_by": 448,
+      "cited_by": 460,
       "keywords": [
         "DESI",
         "survey design",
@@ -1060,7 +1090,7 @@
       "year": 2023,
       "journal": "CLEAN - Soil Air Water",
       "doi": "10.1002/clen.202200222",
-      "cited_by": 19,
+      "cited_by": 20,
       "keywords": [
         "PM10",
         "PM2.5",
@@ -1099,7 +1129,7 @@
       "year": 2023,
       "journal": "The Astrophysical Journal",
       "doi": "10.3847/1538-4357/aca5fa",
-      "cited_by": 130,
+      "cited_by": 131,
       "keywords": [
         "DESI survey",
         "luminous red galaxies",
@@ -1161,7 +1191,7 @@
       "year": 2022,
       "journal": "Physica A Statistical Mechanics and its Applications",
       "doi": "10.1016/j.physa.2022.128159",
-      "cited_by": 14,
+      "cited_by": 15,
       "keywords": [
         "cosmic ray intensity",
         "cutoff rigidity",
@@ -1181,7 +1211,7 @@
       "year": 2022,
       "journal": "Journal of advanced instrumentation in science.",
       "doi": "10.31526/jais.2022.271",
-      "cited_by": 5,
+      "cited_by": 4,
       "keywords": [
         "muography",
         "MUTE",
@@ -1306,7 +1336,7 @@
       "year": 2020,
       "journal": "Annals of Geophysics",
       "doi": "10.4401/ag-8353",
-      "cited_by": 29,
+      "cited_by": 30,
       "keywords": [
         "muon tomography",
         "muography",
