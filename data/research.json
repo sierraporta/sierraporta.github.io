@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07",
+  "generated_at": "2026-12-15",
   "author": {
     "name": "David Sierra-Porta",
     "scopus_id": "57191333650",
@@ -7,8 +7,8 @@
     "scopus_url": "https://www.scopus.com/authid/detail.uri?authorId=57191333650",
     "orcid_url": "https://orcid.org/0000-0003-3461-1347",
     "h_index": 12,
-    "citation_count": 988,
-    "document_count": 75,
+    "citation_count": 1004,
+    "document_count": 74,
     "affiliation": "Universidad Tecnológica de Bolívar"
   },
   "publications_by_year": {
@@ -28,11 +28,11 @@
     "2019": 2,
     "2020": 4,
     "2021": 3,
-    "2022": 6,
+    "2022": 5,
     "2023": 7,
-    "2024": 12,
+    "2024": 11,
     "2025": 7,
-    "2026": 22
+    "2026": 23
   },
   "citation_trend": {
     "2006": 3,
@@ -41,13 +41,13 @@
     "2017": 6,
     "2018": 30,
     "2019": 17,
-    "2020": 71,
+    "2020": 70,
     "2021": 33,
-    "2022": 42,
-    "2023": 623,
-    "2024": 146,
-    "2025": 19,
-    "2026": 7
+    "2022": 41,
+    "2023": 639,
+    "2024": 147,
+    "2025": 20,
+    "2026": 8
   },
   "fingerprint": [
     {
@@ -56,95 +56,95 @@
     },
     {
       "term": "cosmic",
-      "score": 100
-    },
-    {
-      "term": "space weather",
-      "score": 91
+      "score": 92
     },
     {
       "term": "solar activity",
-      "score": 91
+      "score": 83
+    },
+    {
+      "term": "space weather",
+      "score": 83
     },
     {
       "term": "solar cycle",
-      "score": 82
+      "score": 75
     },
     {
       "term": "geomagnetic storms",
-      "score": 73
+      "score": 67
     },
     {
       "term": "forbush decreases",
-      "score": 73
-    },
-    {
-      "term": "ray",
-      "score": 64
-    },
-    {
-      "term": "time",
-      "score": 64
-    },
-    {
-      "term": "forbush",
-      "score": 64
-    },
-    {
-      "term": "cosmic ray intensity",
-      "score": 64
-    },
-    {
-      "term": "learning",
-      "score": 64
-    },
-    {
-      "term": "machine",
-      "score": 64
+      "score": 67
     },
     {
       "term": "sunspot number",
-      "score": 55
+      "score": 58
+    },
+    {
+      "term": "ray",
+      "score": 58
+    },
+    {
+      "term": "time",
+      "score": 58
+    },
+    {
+      "term": "forbush",
+      "score": 58
+    },
+    {
+      "term": "cosmic ray intensity",
+      "score": 58
     },
     {
       "term": "interplanetary magnetic field",
-      "score": 55
+      "score": 50
     },
     {
-      "term": "index",
-      "score": 55
+      "term": "machine",
+      "score": 50
     },
     {
-      "term": "urban",
-      "score": 55
-    },
-    {
-      "term": "muography",
-      "score": 55
+      "term": "learning",
+      "score": 50
     },
     {
       "term": "water cherenkov detector",
-      "score": 55
+      "score": 50
     },
     {
-      "term": "multifractal detrended fluctuation analysis",
-      "score": 45
+      "term": "muography",
+      "score": 50
     },
     {
       "term": "curvature",
-      "score": 45
+      "score": 42
+    },
+    {
+      "term": "multifractal detrended fluctuation analysis",
+      "score": 42
+    },
+    {
+      "term": "lempel-ziv complexity",
+      "score": 42
     },
     {
       "term": "series",
-      "score": 45
-    },
-    {
-      "term": "network",
-      "score": 45
+      "score": 42
     },
     {
       "term": "colombia",
-      "score": 45
+      "score": 42
+    },
+    {
+      "term": "network",
+      "score": 42
+    },
+    {
+      "term": "neutron monitor data",
+      "score": 42
     }
   ],
   "sdgs": [
@@ -206,8 +206,36 @@
       "journal": "Space Weather",
       "doi": "10.1029/2026sw005431",
       "cited_by": 0,
-      "keywords": [],
+      "keywords": [
+        "geomagnetically induced currents",
+        "solar wind conditions",
+        "southward interplanetary magnetic field",
+        "dynamic pressure",
+        "auroral electrojet index",
+        "substorm current wedge",
+        "case-control classification"
+      ],
       "abstract": "Geomagnetically induced currents (GIC) are driven by rapid geomagnetic variations, yet when a given site will become active remains difficult to anticipate from upstream data. We analyze 411 artifact‐screened GIC onsets (quiet‐to‐active transitions of measured transformer‐neutral currents) recorded across the contiguous United States during the seven reportable storms of 2024, including the May 20",
+      "type": "Journal Article"
+    },
+    {
+      "title": "Informational analysis of TSA and PSI in Solar Cycle 24",
+      "year": 2026,
+      "journal": "Advances in Space Research",
+      "doi": "10.1016/j.asr.2026.12.011",
+      "cited_by": 0,
+      "keywords": [
+        "solar cycle 24",
+        "solar cycle variation",
+        "Shannon entropy",
+        "Lempel-Ziv complexity",
+        "permutation entropy",
+        "mutual information",
+        "information-theoretic analysis",
+        "quasi-biennial oscillation",
+        "sunspot number"
+      ],
+      "abstract": "Solar-cycle activity is usually summarised by its amplitude, and little is known about how the distribution and ordering of sunspot data change through a cycle. We apply information-theory metrics to the Total Sunspot Area (TSA) and Photometric Sunspot Index (PSI) series of Mandal et al. (2020) for Solar Cycle 24 (SC24), a single and anomalously weak cycle; the results describe this cycle only. A ",
       "type": "Journal Article"
     },
     {
@@ -587,7 +615,7 @@
       "year": 2026,
       "journal": "Ecology Economy and Society–the INSEE Journal",
       "doi": "10.37773/ees.v9i1.1691",
-      "cited_by": 0,
+      "cited_by": 1,
       "keywords": [
         "environmental sustainability",
         "economic inequality",
@@ -655,7 +683,7 @@
       "year": 2025,
       "journal": "Advances in Space Research",
       "doi": "10.1016/j.asr.2025.09.072",
-      "cited_by": 3,
+      "cited_by": 4,
       "keywords": [
         "solar cycle",
         "solar wind",
@@ -828,7 +856,7 @@
       "year": 2024,
       "journal": "Advances in Space Research",
       "doi": "10.1016/j.asr.2024.08.031",
-      "cited_by": 24,
+      "cited_by": 25,
       "keywords": [
         "geomagnetic storms",
         "geomagnetic storm prediction",
@@ -871,7 +899,7 @@
       "year": 2024,
       "journal": "Astronomy and Computing",
       "doi": "10.1016/j.ascom.2024.100857",
-      "cited_by": 6,
+      "cited_by": 7,
       "keywords": [
         "sunspot number prediction",
         "topological properties",
@@ -952,7 +980,7 @@
       "year": 2024,
       "journal": "Discover Water",
       "doi": "10.1007/s43832-024-00068-y",
-      "cited_by": 32,
+      "cited_by": 31,
       "keywords": [
         "water quality index",
         "missing data imputation",
@@ -988,33 +1016,11 @@
       "type": "Journal Article"
     },
     {
-      "title": "Assessing the impact of missing data on water quality index estimation: a machine learning approach",
-      "year": 2024,
-      "journal": "SSRN Electronic Journal",
-      "doi": "10.2139/ssrn.4866628",
-      "cited_by": 0,
-      "keywords": [
-        "water quality index",
-        "missing data imputation",
-        "water quality monitoring",
-        "machine learning imputation",
-        "Bayesian ridge regression",
-        "gradient boosting",
-        "support vector regression",
-        "Theil-Sen regression",
-        "ridge regression",
-        "Kling-Gupta efficiency",
-        "water pollution"
-      ],
-      "abstract": "",
-      "type": "Preprint"
-    },
-    {
       "title": "Dataset for Sun dynamics from topological features",
       "year": 2023,
       "journal": "Data in Brief",
       "doi": "10.1016/j.dib.2023.109728",
-      "cited_by": 3,
+      "cited_by": 4,
       "keywords": [
         "solar activity",
         "solar images",
@@ -1071,7 +1077,7 @@
       "year": 2023,
       "journal": "The Astronomical Journal",
       "doi": "10.3847/1538-3881/accff8",
-      "cited_by": 460,
+      "cited_by": 474,
       "keywords": [
         "DESI",
         "survey design",
@@ -1090,7 +1096,7 @@
       "year": 2023,
       "journal": "CLEAN - Soil Air Water",
       "doi": "10.1002/clen.202200222",
-      "cited_by": 20,
+      "cited_by": 21,
       "keywords": [
         "PM10",
         "PM2.5",
@@ -1148,7 +1154,7 @@
       "year": 2022,
       "journal": "Astrophysics and Space Science",
       "doi": "10.1007/s10509-022-04151-5",
-      "cited_by": 20,
+      "cited_by": 19,
       "keywords": [
         "cosmic rays",
         "solar activity",
@@ -1209,7 +1215,7 @@
     {
       "title": "Muography in Colombia: Simulation Framework, Instrumentation, and Data Analysis",
       "year": 2022,
-      "journal": "Journal of advanced instrumentation in science.",
+      "journal": "Journal of Advanced Instrumentation in Science",
       "doi": "10.31526/jais.2022.271",
       "cited_by": 4,
       "keywords": [
@@ -1228,27 +1234,6 @@
       "type": "Journal Article"
     },
     {
-      "title": "A Empirical Relation between Pm10 , Pm2.5 Pollution Concentration and Urban Tree Density in Urban Areas",
-      "year": 2022,
-      "journal": "SSRN Electronic Journal",
-      "doi": "10.2139/ssrn.4057197",
-      "cited_by": 0,
-      "keywords": [
-        "PM10",
-        "PM2.5",
-        "particulate matter",
-        "urban trees",
-        "tree density",
-        "urban green space",
-        "air pollution",
-        "air quality monitoring stations",
-        "satellite imagery",
-        "Bogotá"
-      ],
-      "abstract": "",
-      "type": "Preprint"
-    },
-    {
       "title": "A Empirical Relation between PM10 , PM2.5 Pollution Concentration and Urban Tree Density in Urban Areas",
       "year": 2022,
       "journal": "SSRN Electronic Journal",
@@ -1264,9 +1249,7 @@
         "air pollution",
         "air quality monitoring stations",
         "satellite imagery",
-        "Bogotá",
-        "urban vegetation",
-        "vehicle emissions"
+        "Bogotá"
       ],
       "abstract": "",
       "type": "Preprint"
@@ -1376,7 +1359,7 @@
       "year": 2020,
       "journal": "Environmental Processes",
       "doi": "10.1007/s40710-020-00426-7",
-      "cited_by": 11,
+      "cited_by": 10,
       "keywords": [
         "drinking water quality",
         "water quality index",
